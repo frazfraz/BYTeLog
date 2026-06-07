@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Resources\bytelog.ico</ApplicationIcon>
+    <StartupObject>BYTeLog.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Material Design UI -->
+    <PackageReference Include="MaterialSkin.2" Version="2.3.1" />
+    
+    <!-- Icons -->
+    <PackageReference Include="FontAwesome.Sharp" Version="6.6.0" />
+    
+    <!-- Modern Controls -->
+    <PackageReference Include="ReaLTaiizor" Version="2.3.5" />
+    
+    <!-- Database Access -->
+    <PackageReference Include="MySqlConnector" Version="2.3.7" />
+    <PackageReference Include="Dapper" Version="2.1.35" />
+    
+    <!-- PDF Generation -->
+    <PackageReference Include="QuestPDF" Version="2024.10.3" />
+    
+    <!-- Charts -->
+    <PackageReference Include="LiveChartsCore.SkiaSharpView.WinForms" Version="2.0.0-rc2" />
+    
+    <!-- Security -->
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    
+    <!-- Logging -->
+    <PackageReference Include="Serilog" Version="4.0.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="6.0.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Fonts\Montserrat-Bold.ttf" />
+    <EmbeddedResource Include="Resources\Fonts\Nunito-Regular.ttf" />
+    <EmbeddedResource Include="Resources\Fonts\Nunito-SemiBold.ttf" />
+    <EmbeddedResource Include="Resources\Fonts\JetBrainsMono-Regular.ttf" />
+  </ItemGroup>
+
+</Project>
